@@ -1,0 +1,23 @@
+# Adatok és köztes eredmények (nem kerülnek fel a GitHubra)
+adatok/*
+!adatok/README.md
+*.rds
+*.RData
+*.rda
+*.csv
+*.xlsx
+*.txt
+*.png
+*.pdf
+*.docx
+*.rar
+*.zip
+abrak_*/
+
+# R és RStudio
+.Rhistory
+.Rapp.history
+.Rproj.user/
+*.Rproj
+.DS_Store
+Thumbs.db
